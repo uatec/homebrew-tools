@@ -3,10 +3,10 @@ require (Tap.fetch("uatec/tools").path/"lib/private_strategy").to_s
 class Baird < Formula
   desc "Fully integrated tv and streaming media player"
   homepage "https://github.com/uatec/baird"
-  url "https://github.com/uatec/baird/releases/download/v0.0.348/Baird-linux-arm64.zip",
+  url "https://github.com/uatec/baird/releases/download/v0.0.349/Baird-linux-arm64.zip",
       using: PrivateGitHubDownloadStrategy
-  version "0.0.348"
-  sha256 "18c5572c07ce3cf0c4ce86b1538a58d452092d9cc0cf94ad8f373c93e29c06f7"
+  version "0.0.349"
+  sha256 "37d5ea240cb8743c0823f8974d4d619d5db05e5cc2dbcc3906ec681014303459"
 
 
     # depends_on "libgbm1"
