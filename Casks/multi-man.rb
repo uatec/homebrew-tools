@@ -2,7 +2,7 @@ require (Tap.fetch("uatec/tools").path/"lib/private_strategy").to_s
 
 cask "multi-man" do
   version "0.1.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "0448bb3f3513cce5e13d5d4e3f80ec9f0f20e7c8c8038a5ee6d33b58e23034b2"
 
   url "https://github.com/uatec/multi-man/releases/download/v#{version}/multi-man-macos-arm64.zip",
       using: PrivateGitHubDownloadStrategy

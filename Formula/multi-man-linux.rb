@@ -6,7 +6,7 @@ class MultiManLinux < Formula
   url "https://github.com/uatec/multi-man/releases/download/v0.1.0/multi-man-linux-x86_64.tar.gz",
       using: PrivateGitHubDownloadStrategy
   version "0.1.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "ca5305a9713674714feeb967f440929cd9a5631e4fd30568cef4298f24d9c429"
 
   depends_on arch: :x86_64
   depends_on :linux
