@@ -64,12 +64,13 @@ To install casks or formulae that download from private GitHub repositories, you
 - `secure-tap-access`: Helper to setup authenticated access for uatec/tools tap
 - `sysupdate`: Tool for managing many different software update mechanisms
 - `claude-sync`: Sync Claude Code and Claude Desktop config across machines ([uatec/claude-sync](https://github.com/uatec/claude-sync))
+- `multi-man-linux`: Share one keyboard and mouse across several machines (Linux, x86_64)
 
 
 ## Available Casks
 
 <!-- Add your casks here -->
-- None yet
+- `multi-man`: Share one keyboard and mouse across several machines (macOS, Apple Silicon)
 
 ## Contributing
 
