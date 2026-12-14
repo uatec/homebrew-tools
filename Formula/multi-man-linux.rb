@@ -47,6 +47,6 @@ class MultiManLinux < Formula
   end
 
   test do
-    assert_match "kvmd", shell_output("#{bin}/kvmd --help")
+    assert_match "kvmd", shell_output("#{bin}/kvmd ctl help 2>&1")
   end
 end
